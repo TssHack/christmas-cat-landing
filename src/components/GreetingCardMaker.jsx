@@ -217,6 +217,7 @@ export function GreetingCardMaker() {
                       <rect x="0" y="0" width="26" height="5.5" fill="#239f40" />
                       <rect x="0" y="5.5" width="26" height="5.5" fill="#ffffff" />
                       <rect x="0" y="11" width="26" height="5.5" fill="#da0000" />
+                      <circle cx="13" cy="8.25" r="2.2" fill="#e6a800" />
                       <rect
                         x="0"
                         y="0"

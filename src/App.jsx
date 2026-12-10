@@ -179,7 +179,17 @@ export default function App() {
                 <div className="hero-badge">
                   <span className="iran-mini-flag" aria-hidden="true">
                     <span style={{ background: '#239f40' }} />
-                    <span style={{ background: '#ffffff' }} />
+                    <span style={{ background: '#ffffff', display: 'grid', placeItems: 'center' }}>
+                      <i
+                        style={{
+                          width: 4,
+                          height: 4,
+                          borderRadius: '50%',
+                          background: '#e6a800',
+                          display: 'block',
+                        }}
+                      />
+                    </span>
                     <span style={{ background: '#da0000' }} />
                   </span>
                   <span>ویژه تبریک کریسمس و سال نو میلادی</span>

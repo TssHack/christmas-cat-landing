@@ -75,20 +75,69 @@ export function IranFlag({ x = 112, y = -50, rotate = -14, scale = 1, animate = 
           d="M 0 57 Q 34 49, 68 57 Q 100 64, 126 57 L 126 85 Q 100 92, 68 85 Q 34 77, 0 85 Z"
           fill="#da0000"
         />
-        {/* Stylized Red Emblem centered in White Band */}
-        <g
-          transform="translate(63, 42.5)"
-          fill="none"
-          stroke="#da0000"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-        >
-          <path d="M 0 -9.5 L 0 9.5" />
-          <path d="M -8.5 -5 C -10.5 4.5, -4 9.5, 0 8.5" />
-          <path d="M 8.5 -5 C 10.5 4.5, 4 9.5, 0 8.5" />
-          <path d="M -4.2 -6 C -5.2 1.2, -2 6.2, 0 6.2" />
-          <path d="M 4.2 -6 C 5.2 1.2, 2 6.2, 0 6.2" />
-          <path d="M -3.2 -11.5 Q 0 -8.2, 3.2 -11.5" strokeWidth="2.4" />
+        {/* Lion and Sun (شیر و خورشید) Emblem centered in White Band */}
+        <g transform="translate(63, 42.5)">
+          {/* Rising Golden Sun & Rays */}
+          <g stroke="#d99b00" strokeWidth="1.9" strokeLinecap="round">
+            <line x1="-1" y1="-11" x2="-1" y2="-15.5" />
+            <line x1="-8" y1="-9" x2="-11.5" y2="-12.5" />
+            <line x1="6" y1="-9" x2="9.5" y2="-12.5" />
+            <line x1="-12" y1="-3.5" x2="-16" y2="-5" />
+            <line x1="10" y1="-3.5" x2="14" y2="-5" />
+          </g>
+          <path d="M -9 -2 A 8.5 8.5 0 0 1 7 -2 Z" fill="#f2b705" stroke="#b87d00" strokeWidth="1.4" />
+
+          {/* Tiny Pahlavi Crown above Sun */}
+          <path
+            d="M -5.5 -14.5 L -4.5 -18.5 L -1 -16.5 L 2.5 -18.5 L 3.5 -14.5 Z"
+            fill="#f2b705"
+            stroke="#9c6900"
+            strokeWidth="1.2"
+            strokeLinejoin="round"
+          />
+
+          {/* Stylized Walking Lion holding Raised Scimitar Sword */}
+          {/* Tail curling up */}
+          <path
+            d="M 10 3 C 16 1, 17 -6, 13 -8"
+            fill="none"
+            stroke="#b87d00"
+            strokeWidth="2.4"
+            strokeLinecap="round"
+          />
+          {/* Body */}
+          <path
+            d="M -9 3 C -7 -2, 6 -2, 11 2 C 12 6, 8 8, 4 7 L -7 7 Z"
+            fill="#e6a800"
+            stroke="#9c6900"
+            strokeWidth="1.6"
+            strokeLinejoin="round"
+          />
+          {/* Mane & Head */}
+          <circle cx="-10" cy="0.5" r="4.8" fill="#d99b00" stroke="#9c6900" strokeWidth="1.5" />
+          {/* Legs */}
+          <path
+            d="M -8 7 L -10 12.5 M -3 7 L -2 12.5 M 5 7 L 4 12.5 M 9 6.5 L 11.5 12.5"
+            stroke="#9c6900"
+            strokeWidth="2.3"
+            strokeLinecap="round"
+          />
+          {/* Raised Front Paw + Curved Scimitar Sword */}
+          <path
+            d="M -12 2.5 L -17 -2.5"
+            stroke="#9c6900"
+            strokeWidth="2.3"
+            strokeLinecap="round"
+          />
+          <path
+            d="M -17 -2.5 C -20 -9, -15 -14.5, -10 -15.5"
+            fill="none"
+            stroke="#b87d00"
+            strokeWidth="2.4"
+            strokeLinecap="round"
+          />
+          {/* Baseline under paws */}
+          <line x1="-13" y1="13" x2="14" y2="13" stroke="#9c6900" strokeWidth="1.6" strokeLinecap="round" />
         </g>
         {/* Signature Thick Black Outline */}
         <path
